@@ -22,7 +22,7 @@ cp4d:
   # - text-to-speech
   # - watson-assistant
   # - watson-discovery
-  # - watsonx-ai
+  - watsonx-ai
   # - watsonx-code-assistant
   # - watsonx-code-assistant-ansible
   # - watsonx-code-assistant-z
@@ -354,7 +354,7 @@ cp4d:
 
   - name: watsonx_ai
     description: watsonx.ai
-    state: removed
+    state: installed
     installation_options:
       tuning_disabled: true
       liteInstall: false
@@ -491,7 +491,7 @@ cp4d:
     - model_id: ibm-slate-30m-english-rtrvr
       state: removed
     - model_id: ibm-slate-125m-english-rtrvr
-      state: removed
+      state: installed
     # Reranker models
     - model_id: granite-embedding-english-reranker-r2
       state: removed
