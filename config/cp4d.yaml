@@ -236,7 +236,7 @@ cp4d:
     installation_options:
       scaleConfig: x-small
 
- - name: model_gateway
+  - name: model_gateway
     description: Model Gateway
     state: installed
 
